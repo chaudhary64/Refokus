@@ -195,7 +195,7 @@ const Home = () => {
         >
           <img
             className="w-28 sm-custom:w-36 sm:w-44 md:w-48 lg:w-52 xl:w-80 mx-auto rounded-lg xl:rounded-2xl"
-            src="/assets/images/home/webflow-enterprise-partner.png"
+            src="/assets/images/home/webflow-enterprise-partner.webp"
             alt=""
           />
           <p

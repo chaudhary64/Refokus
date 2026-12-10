@@ -78,7 +78,7 @@ const About = () => {
             alt="11"
           />
           <motion.img
-            src="/assets/images/about/04.png"
+            src="/assets/images/about/04.webp"
             style={{
               top: image4Top,
               left: "34%",
@@ -107,7 +107,7 @@ const About = () => {
             alt="06"
           />
           <motion.img
-            src="/assets/images/about/07.png"
+            src="/assets/images/about/07.webp"
             style={{
               top: image7Top,
               left: image7Left,
@@ -145,7 +145,7 @@ const About = () => {
             alt="09"
           />
           <motion.img
-            src="/assets/images/about/10.png"
+            src="/assets/images/about/10.webp"
             style={{
               top: image10Top,
             }}
@@ -246,7 +246,7 @@ const About = () => {
       <section id="Steffi&Leo" className="mt-10 sm:mt-12 md:mt-14 lg:mt-16">
         <img
           className="h-28 sm-custom:h-32 sm:h-36 md:h-40 lg:h-52 xl:h-80 ml-8 lg:ml-10"
-          src="/assets/images/about/17.png"
+          src="/assets/images/about/17.webp"
           alt=""
         />
         <div className="mt-5 lg:mt-10 text-white px-10 lg:px-20 flex justify-between items-center">

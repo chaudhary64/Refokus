@@ -13,8 +13,8 @@ export const overviewProjects = [
   {
     id: 2,
     heading: "Cula",
-    img1: "/assets/images/home/2u.png",
-    img2: "/assets/images/home/2l.png",
+    img1: "/assets/images/home/2u.webp",
+    img2: "/assets/images/home/2l.webp",
     video: "/assets/videos/Cula.mp4",
     bgColor: "#4A576B",
     rightUpperText: "Concept, Design, 3D, Webflow+WebGL Development",
@@ -35,8 +35,8 @@ export const overviewProjects = [
   {
     id: 4,
     heading: "TTR",
-    img1: "/assets/images/home/4u.jpg",
-    img2: "/assets/images/home/4l.jpg",
+    img1: "/assets/images/home/4u.webp",
+    img2: "/assets/images/home/4l.webp",
     video: "/assets/videos/TTR.webm",
     bgColor: "#4A576B",
     rightUpperText:
@@ -47,8 +47,8 @@ export const overviewProjects = [
   {
     id: 5,
     heading: "Maniv",
-    img1: "/assets/images/home/5u.png",
-    img2: "/assets/images/home/5l.png",
+    img1: "/assets/images/home/5u.webp",
+    img2: "/assets/images/home/5l.webp",
     video: "/assets/videos/Maniv.mp4",
     bgColor: "#2DCB76",
     rightUpperText: "Branding, Design, Webflow+GSAP Development",
@@ -58,8 +58,8 @@ export const overviewProjects = [
   {
     id: 6,
     heading: "SILVR",
-    img1: "/assets/images/home/6u.jpg",
-    img2: "/assets/images/home/6l.jpg",
+    img1: "/assets/images/home/6u.webp",
+    img2: "/assets/images/home/6l.webp",
     video: "/assets/videos/Silvr.webm",
     bgColor: "#FF7548",
     rightUpperText: "Design, Webflow Development",
