@@ -4,7 +4,7 @@ export const overviewProjects = [
     heading: "ARQITEL",
     img1: "/assets/images/home/1u.webp",
     img2: "/assets/images/home/1l.webp",
-    video: "/assets/videos/Arqitel.webm",
+    video: "/assets/videos/Arqitel",
     bgColor: "#5355EE",
     rightUpperText: "Concept, Design, 3D, Webflow+WebGL Development",
     rightLowerText:
@@ -15,7 +15,7 @@ export const overviewProjects = [
     heading: "Cula",
     img1: "/assets/images/home/2u.webp",
     img2: "/assets/images/home/2l.webp",
-    video: "/assets/videos/Cula.mp4",
+    video: "/assets/videos/Cula",
     bgColor: "#4A576B",
     rightUpperText: "Concept, Design, 3D, Webflow+WebGL Development",
     rightLowerText:
@@ -26,7 +26,7 @@ export const overviewProjects = [
     heading: "INTENSEYE",
     img1: "/assets/images/home/3u.webp",
     img2: "/assets/images/home/3l.webp",
-    video: "/assets/videos/Intenseye.webm",
+    video: "/assets/videos/Intenseye",
     bgColor: "#1626F3",
     rightUpperText: "Concept, Design, Webflow Development",
     rightLowerText:
@@ -37,7 +37,7 @@ export const overviewProjects = [
     heading: "TTR",
     img1: "/assets/images/home/4u.webp",
     img2: "/assets/images/home/4l.webp",
-    video: "/assets/videos/TTR.webm",
+    video: "/assets/videos/TTR",
     bgColor: "#4A576B",
     rightUpperText:
       "Concept, Design, 3D, Webflow+WebGL Development, AI Integrations",
@@ -49,7 +49,7 @@ export const overviewProjects = [
     heading: "Maniv",
     img1: "/assets/images/home/5u.webp",
     img2: "/assets/images/home/5l.webp",
-    video: "/assets/videos/Maniv.mp4",
+    video: "/assets/videos/Maniv",
     bgColor: "#2DCB76",
     rightUpperText: "Branding, Design, Webflow+GSAP Development",
     rightLowerText:
@@ -60,7 +60,7 @@ export const overviewProjects = [
     heading: "SILVR",
     img1: "/assets/images/home/6u.webp",
     img2: "/assets/images/home/6l.webp",
-    video: "/assets/videos/Silvr.webm",
+    video: "/assets/videos/Silvr",
     bgColor: "#FF7548",
     rightUpperText: "Design, Webflow Development",
     rightLowerText:

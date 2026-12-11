@@ -3,6 +3,7 @@ import BlurCards from "@/components/cards/BlurCards";
 import Marquees from "@/components/marquee/Marquees";
 import Expander from "@/pages/about/components/Expander";
 import Cards from "@/components/cards/Cards";
+import VideoSources from "@/components/ui/VideoSources";
 import Footer from "@/layout/Footer";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { faqItems, statCards } from "@/data/about";
@@ -201,9 +202,10 @@ const About = () => {
               autoPlay
               muted
               loop
-              src="/assets/videos/AboutPageVideo.webm"
               className="h-full w-full object-cover rounded-lg sm:rounded-2xl lg:rounded-3xl"
-            ></video>
+            >
+              <VideoSources src="/assets/videos/AboutPageVideo" />
+            </video>
           </motion.div>
           <motion.img
             style={{ scale: sideItemsScale, rotateY: sideRotation }}

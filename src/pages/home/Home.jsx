@@ -1,6 +1,7 @@
 import Marquees from "@/components/marquee/Marquees";
 import OverviewWork from "@/pages/home/components/OverviewWork";
 import Button from "@/components/ui/Button";
+import VideoSources from "@/components/ui/VideoSources";
 import { Link } from "react-router-dom";
 import Cards from "@/components/cards/Cards";
 import Footer from "@/layout/Footer";
@@ -155,9 +156,10 @@ const Home = () => {
             autoPlay
             muted
             loop
-            src="/assets/videos/Refokus-2022.webm"
             className="w-32 sm:w-40 md:w-64 lg:w-72 xl:w-96 object-cover rounded-md sm:rounded-lg md:rounded-xl xl:rounded-2xl"
-          ></video>
+          >
+            <VideoSources src="/assets/videos/Refokus-2022" />
+          </video>
           <p
             style={{
               lineHeight: "1",

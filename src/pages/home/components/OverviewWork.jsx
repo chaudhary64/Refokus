@@ -1,5 +1,6 @@
 import { useRef } from "react";
 import Button from "@/components/ui/Button";
+import VideoSources from "@/components/ui/VideoSources";
 import { motion, useInView } from "framer-motion";
 
 const OverviewWork = ({
@@ -43,13 +44,9 @@ const OverviewWork = ({
       {/* RightPart */}
       <div className="h-full w-1/2 mt-auto flex flex-col gap-3 sm:gap-4 xl:gap-9">
         <span className="inline-block overflow-hidden rounded-xl">
-          <video
-            muted
-            loop
-            autoPlay
-            src={video}
-            className="w-full rounded-xl"
-          ></video>
+          <video muted loop autoPlay className="w-full rounded-xl">
+            <VideoSources src={video} />
+          </video>
         </span>
         <span
           style={{

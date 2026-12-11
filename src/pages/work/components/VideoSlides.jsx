@@ -1,5 +1,6 @@
 import { useEffect, useRef } from "react";
 import { motion } from "framer-motion";
+import VideoSources from "@/components/ui/VideoSources";
 
 const VideoSlides = ({ src, id, videoSlidesControls, play }) => {
   const videoElem = useRef(null);
@@ -16,12 +17,13 @@ const VideoSlides = ({ src, id, videoSlidesControls, play }) => {
         ref={videoElem}
         animate={videoSlidesControls}
         id={id}
-        src={src}
         autoPlay={play}
         loop
         muted
         className="h-full w-full pointer-events-none object-cover rounded-lg md:rounded-xl lg:rounded-2xl"
-      ></motion.video>
+      >
+        <VideoSources src={src} />
+      </motion.video>
     </>
   );
 };
